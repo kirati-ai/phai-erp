@@ -1,0 +1,13 @@
+บัญชีไผ่ · Phai ERP
+Copyright (c) 2026 Phai Family by Monrak Net (Kirati Kittikhun)
+
+ตั้งแต่ 2026-12-17 Phai ERP ใช้ใบอนุญาตไผ่ 1.0 (LICENSE) ฉบับเดียวกับทุกโครงการของครอบครัวไผ่
+รุ่นที่ออกก่อนหน้านั้น (ถึง 1.0.0) ออกภายใต้ MIT และคงเป็น MIT ตามเดิม (LICENSES/MIT.txt)
+
+ส่วนของผู้อื่นใช้ใบอนุญาตของมันเอง (รายละเอียดใน public/vendor/README.md):
+Tabler และ Tabler Icons (MIT), PDF.js (Apache 2.0), ฟอนต์ IBM Plex Sans Thai และฟอนต์ลายมือ
+Charm, Charmonman, Itim, Mali, Sriracha (SIL OFL 1.1)
+
+Since 2026-12-17 Phai ERP is under the Phai License 1.0 (LICENSE), the one licence of every Phai
+project. Releases made before that (up to 1.0.0) came under MIT and stay MIT (LICENSES/MIT.txt).
+Parts by others keep their own licences, listed above and in public/vendor/README.md.
